@@ -1,4 +1,4 @@
-# LogisTech – Warehouse Orchestration System
+# LogisTech – Automated Warehouse System
 
 ## Project Overview
 
@@ -71,16 +71,16 @@ To keep sensitive information secure, database credentials are not hardcoded.
 
 Create a file named `.env` in the root directory:
 ```
-DB_URL=jdbc:mysql://localhost:3306/logistech
+DB_URL= Mysql url
 DB_USER=root
 DB_PASSWORD=your_mysql_password
 ```
 
 The Database class reads these values like this:
 ```java
-String url = System.getenv("DB_URL");
-String user = System.getenv("DB_USER");
-String password = System.getenv("DB_PASSWORD");
+String url = dotenv.get("DB_URL");
+String user = dotenv.get("DB_USER");
+String password = dotenv.get("DB_PASSWORD");
 ```
 
 This approach keeps the project safe for GitHub and aligns with real backend practices.
@@ -118,7 +118,7 @@ Click ▶ Run
 
 OR using terminal:
 ```
-mvn exec:java -Dexec.mainClass="logistech.Main"
+mvn exec:java"
 ```
 
 ---
@@ -183,5 +183,5 @@ The project is written with clarity in mind. Each class has a defined responsibi
 
 ## Author
 Created by: Rajat Kumar
-Project: LogisTech – Warehouse Orchestration System
+Project: LogisTech – Automated Warehouse System
 
