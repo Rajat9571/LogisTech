@@ -1,0 +1,15 @@
+# IntelliJ files
+.idea/
+*.iml
+
+# Maven build output
+target/
+
+# Environment variables
+.env
+
+# macOS system clutter
+.DS_Store
+
+# Logs
+*.log

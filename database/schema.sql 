@@ -1,0 +1,24 @@
+CREATE DATABASE IF NOT EXISTS logistech;
+USE logistech;
+
+CREATE TABLE bins (
+    bin_id INT AUTO_INCREMENT PRIMARY KEY,
+    capacity INT NOT NULL,
+    used_space INT DEFAULT 0,
+    location_code VARCHAR(50) NOT NULL
+);
+
+INSERT INTO bins (capacity, used_space, location_code) VALUES
+(50, 0, 'A-1'),
+(100, 0, 'A-2'),
+(150, 0, 'B-1'),
+(200, 0, 'B-2');
+
+CREATE TABLE shipment_logs (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    tracking_id VARCHAR(100) NOT NULL,
+    bin_id INT,
+    status VARCHAR(50),
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (bin_id) REFERENCES bins(bin_id)
+);
